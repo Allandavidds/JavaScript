@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: lightblue;
+            color: black;
+            font: normal 20pt Arial;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <script>
+        var nome = window.prompt('Qual é seu nome?') //Janela com campo de texto
+        document.write(`Olá, <strong>${nome}</strong>! Seu nome tem ${nome.length} letras <br>`) //length é uma propriedade que retorna o tamanho de uma string
+        document.write(`Seu nome em maiúsculas é ${nome.toUpperCase()} <br>`) //toUpperCase() é um método que transforma uma string em maiúsculas
+        document.write(`Seu nome em minúsculas é ${nome.toLowerCase()} <br>`) //toLowerCase() é um método que transforma uma string em minúsculas
+    </script>
+</body>
+</html>
